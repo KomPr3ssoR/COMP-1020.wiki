@@ -59,7 +59,7 @@
   * Printing "row" 0 and "column" 9(remember we start counting from 0)     
   `System.out.println(myArray[0][9]);`    
 * Creating a 3D array of booleans, 2 by 3 by 4:    
-  `boolean[][][] myArray = new boolean[2][3][4];    
+  `boolean[][][] myArray = new boolean[2][3][4];`       
 * Access order is consistent with creation order(for the dimensions):   
   * Changing a value to true at indices(1,2,3):    
     `myArray[1][2][3] = true;`   

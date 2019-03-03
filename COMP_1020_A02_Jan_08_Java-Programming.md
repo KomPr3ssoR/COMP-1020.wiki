@@ -301,6 +301,98 @@ These rules will make your code more readable:
   `Scanner keyboardInput = new Scanner(System.in);`    
   `keyboardInput` is a variable name, you can call it whatever you want    
 * Now, on this Scanner object that we just created, we can use any of these methods to get input    
+  `keyboardInput.nextInt()    -> int`   
+  `keyboardInput.nextLong()   -> long`   
+  `keyboardInput.nextFloat()  -> float`   
+  `keyboardInput.nextDouble() -> double`   
+  `keyboardInput.next()       -> String`   
+  `keyboardInput.nextLine()   -> String`   **Returns the entire line, including blank spaces**    
+  **Return only the next token: sequence of non-blank characters**   
+  **These methods automatically convert the keyboard input to the specified type. You will get an error if**     
+  **the next token entered by the user is not of the expected format**
+
+***
+### Type conversions   
+* We have seen before how to convert a number to a String (using the empty string and concatenation)   
+* You will often have to do the opposite: from String to number (e.g. from command line arguments)    
+* `“57”` is not the same as `57` -> you cannot store a String in an int variable    
+* String to primitive type conversion:    
+  `Integer.parseInt(String)` -> to int    
+  `Long.parseLong(String)` -> to long    
+  `Double.parseDouble(String)` -> to double    
+  `Float.parseFloat(String)` -> to float    
+  `Boolean.parseBoolean(String)` -> to boolean    
+* Replace `String` in the above methods by any String you want to convert.    
+  Once again, the String must be convertible to the corresponding type, otherwise you’ll get an error.    
+* Replace `int`/`long`/`double`/`float`/`boolean` in the above methods by the variable of that type you want to convert.    
+* These methods are called automatically by Java when you concatenate these primitive types with a `String`.    
+
+***
+### Conversion by casting    
+* You can also force conversion between some types of values using type casting    
+* Use (desiredType) in front of the variable/value to convert
+  **Example**   
+  `double d = 102.3;`    
+  `int i = (int) d;`    
+  `System.out.println(i); //102 will be printed, the .3 is dropped`    
+* When converting a floating-point number to an integer type, all decimals just disappear     
+  (equivalent to rounding down)    
+  **Example**    
+  `double d = 102.999999999`    
+  `int i = (int) d;`     
+  `System.out.println(i); //102 will be printed, it’s not rounded to the nearest integer`          
+* Type casting is used to go from a “bigger” to a “smaller” numeric type (`double` → `float` → `long` → `int`)     
+* Casting can make you lose information (e.g. when going from double to int, you lose the decimals)    
+* You cannot cast Strings to/from numbers     
+  * Use the methods shown previously     
+
+***
+### Operators ++ and --     
+* They must be used on a variable only    
+* `++` is the incrementation operator (adds 1 to the value of the variable)    
+  → equivalent to `x = x + 1`;    
+* `--` is the decrementation operator (removes 1 to the value of the variable)     
+  → equivalent to `x = x - 1`;     
+* They can be used as a prefix or postfix to the variable   
+* `x++` → returns the value of x and then increments it     
+* `++x` → increments x and then returns its value     
+  **same principle for decrement**     
+  **Example:**    
+  `int x = 5;`    
+  `System.out.println(x++); //prints 5`    
+  `System.out.println(x); //prints 6`    
+  `System.out.println(++x); //prints 7`    
+
+***
+### Other ways of incrementing     
+* `++` only increments by one (same for `--`, decrements by one)   
+* If you want to increment (decrement) by more than one, use `+=` (`-=`)     
+  **Example:**     
+  `x = x + 2` → equivalent to `x += 2`    
+  `x = x - 5` → equivalent to `x -= 5`   
+  `x = x / 2` → equivalent to `x /= 2`       
+  `x = x * 10` → equivalent to `x *= 10`     
+
+***
+### The boolean type   
+* Recall that `boolean` can take 2 values: `true` or `false`    
+  `boolean myBool = true;`    
+  `myBool = false;`   
+* Three operations on `boolean`:    
+  * `&&` → and (binary)     
+  * `||` → or (binary)    
+  * `!` → not (unary)    
+
+
+
+  
+
+
+     
+  
+
+
+
   
 
 

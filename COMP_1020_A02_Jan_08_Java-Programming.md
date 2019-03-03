@@ -457,7 +457,14 @@ counter++;
 ### Do - while loops     
 * Do - while is similar to a while loop, except that it
 executes the block first, and then checks the boolean
-expression → guarantees at least 1 execution of block
+expression → guarantees at least 1 execution of block    
+  **Example**     
+  int counter = 0;    
+do {    
+System.out.println(counter);    
+counter++;    
+}    
+while ( counter <= 10 );     
 
 
  

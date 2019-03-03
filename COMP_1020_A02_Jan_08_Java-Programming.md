@@ -381,7 +381,91 @@ These rules will make your code more readable:
 * Three operations on `boolean`:    
   * `&&` → and (binary)     
   * `||` → or (binary)    
-  * `!` → not (unary)    
+  * `!` → not (unary)      
+
+***
+### Relational operators     
+* Operators that test a relation between two values and
+return a `boolean`    
+* Six relational operators:    
+  * `==` → equal to
+  * `!=` → not equal to
+  * `<` → less than
+  * `<=` → less than or equal to
+  * `>` → greater than
+  * `>=` → greater than or equal to     
+* Special note on `==`     
+  * Do not use on Strings → not appropriate for comparing Strings      
+  * Use instead:     
+    `string1.equals(string2) //returns true or false`     
+    `string1.compareTo(string2) //returns an int (char value difference between first 2 dissimilar chars) → returns 0 if Strings are identical`     
+* Also, do not use `==` or `!=` for booleans      
+  * It’s completely redundant and useless      
+    `flag == true` → equivalent to: `flag`       
+    `flag != true` → equivalent to: `!flag`      
+
+***
+### Conditions - if, else if, else    
+* The `if`, `else if` and `else` statements give us choices      
+* The `if` and `else if` statements must be followed by an
+expression giving a boolean result within parentheses      
+  * `else` is not followed by an expression      
+* Then you open a block (using curly brackets {})
+containing the statements to be executed if the
+expression is `true`     
+  **Example**     
+  `int number = -5;`     
+`if (number > 0){`    
+`System.out.println(“Positive number”);`    
+`}`     
+`else if (number == 0)`     
+`System.out.println(“Zero”);`     
+`else`     
+`System.out.println(“Negative number”);`
+
+***
+### Loops    
+* There are three different types of loops that you can
+use:     
+  * for loops    
+  * while loops    
+  * do - while     
+  * You can always get the same end result with any of
+the three types, but in most cases one specific type of
+loop will be more appropriate for the task     
+
+***
+### For loops   
+* Probably the one we use most often    
+  **Example**   
+  for ( int i = 0; i <= 10; i++ ) {     
+System.out.println(i);     
+}      
+
+***
+### While loops    
+* While loops only require a boolean expression inside
+parenthesis    
+  **Example**    
+  int counter = 0;     
+while ( counter <= 10 ) {     
+System.out.println(counter);      
+counter++;     
+}      
+
+***
+### Do - while loops     
+* Do - while is similar to a while loop, except that it
+executes the block first, and then checks the boolean
+expression → guarantees at least 1 execution of block
+
+
+ 
+      
+      
+
+
+   
 
 
 

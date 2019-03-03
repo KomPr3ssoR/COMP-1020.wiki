@@ -466,6 +466,17 @@ counter++;
 }    
 while ( counter <= 10 );     
 
+***
+### Loops - special statements   
+* Two specific keywords can be used inside any type of
+loop:     
+* break  immediately terminates the inner loop     
+* continue  immediately skips to the next iteration
+of the loop     
+    
+
+
+
 
  
       
